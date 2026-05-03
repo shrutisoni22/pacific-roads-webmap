@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1,user-scalable=no,maximum-scale=1,width=device-width">
+        <meta name="mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <link rel="stylesheet" href="./resources/ol.css">
+        <link rel="stylesheet" href="resources/fontawesome-all.min.css">
+        <link href="resources/photon-geocoder-autocomplete.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="./resources/ol-layerswitcher.css">
+        <link rel="stylesheet" href="./resources/qgis2web.css">
+        <style>
+        html, body {
+            background-color: #ffffff;
+        }
+        .ol-control > * {
+            background-color: #f8f8f8!important;
+            color: #444444!important;
+            border-radius: 0px;
+        }
+        .ol-attribution a, .gcd-gl-input::placeholder, .search-layer-input-search::placeholder {
+            color: #444444!important;
+        }
+        .search-layer-input-search {
+            background-color: #f8f8f8!important;
+        }
+        .ol-control > *:focus, .ol-control >*:hover {
+            background-color: rgba(248, 248, 248, 0.7)!important;
+        } 
+        .ol-control {
+            background-color: rgba(255,255,255,.4) !important;
+            padding: 2px !important;
+        } 
+        </style>
+
+        <style>
+        html, body, #map {
+            width: 100%;
+            height: 100%;
+            padding: 0;
+            margin: 0;
+        }
+        </style>
+        <title></title>
+    </head>
+    <body>
+        <div id="map">
+            <div id="popup" class="ol-popup">
+                <a href="#" id="popup-closer" class="ol-popup-closer"></a>
+                <div id="popup-content"></div>
+            </div>
+        </div>
+        <script src="resources/qgis2web_expressions.js"></script>
+        <script src="./resources/functions.js"></script>
+        <script src="./resources/ol.js"></script>
+        <script src="./resources/ol-layerswitcher.js"></script>
+        <script src="resources/photon-geocoder-autocomplete.min.js"></script>
+        <script src="layers/living_street_1.js"></script><script src="layers/path_2.js"></script><script src="layers/pedestrian_3.js"></script><script src="layers/primary_4.js"></script><script src="layers/primary_link_5.js"></script><script src="layers/raceway_6.js"></script><script src="layers/residential_7.js"></script><script src="layers/road_8.js"></script><script src="layers/secondary_9.js"></script><script src="layers/secondary_link_10.js"></script><script src="layers/service_11.js"></script><script src="layers/steps_12.js"></script><script src="layers/tertiary_13.js"></script><script src="layers/tertiary_link_14.js"></script><script src="layers/track_15.js"></script><script src="layers/trunk_16.js"></script><script src="layers/unclassified_17.js"></script><script src="layers/bridge_18.js"></script><script src="layers/bridleway_19.js"></script><script src="layers/construction_20.js"></script><script src="layers/corridor_21.js"></script><script src="layers/cycleway_22.js"></script><script src="layers/escape_23.js"></script><script src="layers/footway_24.js"></script>
+        <script src="styles/living_street_1_style.js"></script><script src="styles/path_2_style.js"></script><script src="styles/pedestrian_3_style.js"></script><script src="styles/primary_4_style.js"></script><script src="styles/primary_link_5_style.js"></script><script src="styles/raceway_6_style.js"></script><script src="styles/residential_7_style.js"></script><script src="styles/road_8_style.js"></script><script src="styles/secondary_9_style.js"></script><script src="styles/secondary_link_10_style.js"></script><script src="styles/service_11_style.js"></script><script src="styles/steps_12_style.js"></script><script src="styles/tertiary_13_style.js"></script><script src="styles/tertiary_link_14_style.js"></script><script src="styles/track_15_style.js"></script><script src="styles/trunk_16_style.js"></script><script src="styles/unclassified_17_style.js"></script><script src="styles/bridge_18_style.js"></script><script src="styles/bridleway_19_style.js"></script><script src="styles/construction_20_style.js"></script><script src="styles/corridor_21_style.js"></script><script src="styles/cycleway_22_style.js"></script><script src="styles/escape_23_style.js"></script><script src="styles/footway_24_style.js"></script>
+        <script src="./layers/layers.js" type="text/javascript"></script> 
+        <script src="./resources/Autolinker.min.js"></script>
+        <script src="./resources/qgis2web.js"></script>        
+    </body>
+</html>
